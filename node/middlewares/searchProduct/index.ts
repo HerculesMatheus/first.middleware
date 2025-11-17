@@ -2,6 +2,7 @@ export async function searchProduct(
   ctx: Context,
   next: () => Promise<unknown>
 ) {
+  ctx.vtex.locale = 'pt-BR'
   const {
     clients: { catalogGraphQL },
     vtex: { route },
