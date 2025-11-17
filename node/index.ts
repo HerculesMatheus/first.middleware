@@ -4,10 +4,10 @@ import type {
   ServiceContext,
   RecorderState,
 } from '@vtex/api'
-import { LRUCache, Service } from '@vtex/api'
+import { LRUCache, Service, method } from '@vtex/api'
 
 import { Clients } from './clients'
-import status from './middlewares/status'
+import { searchProduct } from './middlewares/searchProduct'
 
 const TIMEOUT_MS = 800
 
@@ -49,6 +49,6 @@ export default new Service({
   clients,
   routes: {
     // `status` is the route ID from service.json. It maps to an array of middlewares (or a single handler).
-    status,
+    search: method({ GET: searchProduct }),
   },
 })

@@ -1,9 +1,13 @@
 {
-  "vendor": "qualitydigital",
-  "name": "service-example",
+  "vendor": "acctglobal",
+  "name": "get-sku-middleware",
   "version": "0.0.0",
   "title": "Service Example",
   "description": "Reference app for VTEX IO Services",
+  "dependencies": {
+    "vtex.catalog-api-proxy": "0.x",
+    "vtex.catalog-graphql": "1.x"
+  },
   "mustUpdateAt": "2024-11-06",
   "builders": {
     "node": "7.x"
@@ -25,6 +29,9 @@
     },
     {
       "name": "colossus-write-logs"
+    },
+    {
+      "name": "vtex.catalog-graphql:resolve-graphql"
     }
   ],
   "$schema": "https://raw.githubusercontent.com/vtex/node-vtex-api/master/gen/manifest.schema"
