@@ -1,6 +1,6 @@
 {
   "vendor": "acctglobal",
-  "name": "get-sku-middleware",
+  "name": "get-product-by-id",
   "version": "0.0.0",
   "title": "Service Example",
   "description": "Reference app for VTEX IO Services",
@@ -20,7 +20,7 @@
     {
       "name": "outbound-access",
       "attrs": {
-        "host": "httpstat.us",
+        "host": "portal.vtexcommercestable.com.br",
         "path": "*"
       }
     },

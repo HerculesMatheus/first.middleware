@@ -8,6 +8,7 @@ import { LRUCache, Service, method } from '@vtex/api'
 
 import { Clients } from './clients'
 import { searchProduct } from './middlewares/searchProduct'
+import { locale } from './middlewares/locale'
 
 const TIMEOUT_MS = 800
 
@@ -49,6 +50,6 @@ export default new Service({
   clients,
   routes: {
     // `status` is the route ID from service.json. It maps to an array of middlewares (or a single handler).
-    search: method({ GET: searchProduct }),
+    search: method({ GET: [locale, searchProduct] }),
   },
 })
