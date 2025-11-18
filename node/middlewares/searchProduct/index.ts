@@ -15,9 +15,9 @@ export async function searchProduct(
   }
 
   try {
-    await catalogGraphQL.product(productId)
+    const product = await catalogGraphQL.product(productId)
     ctx.status = 200
-    ctx.body = { message: 'success' }
+    ctx.body = { message: 'success', product }
   } catch (error) {
     ctx.status = 400
     ctx.body = { error }
